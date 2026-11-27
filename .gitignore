@@ -1,4 +1,5 @@
-# Never commit the working exploit / evidence bundle (withheld until patch)
+# Keep the working exploit and full evidence bundle private.
+# public_receipts/ contains reviewed, redacted result excerpts only.
 runner/
 *_runner.*
 *_verifier.*

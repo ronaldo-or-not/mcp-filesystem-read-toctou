@@ -27,6 +27,8 @@ flowchart TD
 | 검사와 읽기 사이에 중간 폴더를 교체 | **외부 난수 파일과 일치하는 내용 반환** |
 | `--read-only` 모드에서 같은 실험 | 외부 내용 반환 확인 |
 
+**결정적 응답:** 요청 경로의 끝은 `allowed/slot/note.txt`였지만 응답 `id=1272`의 본문은 `OUTSIDE-16f075…`로 시작했다. [경로를 가린 실제 응답 발췌](public_receipts/decisive_response_redacted.json)에는 반환 내용과 외부 파일의 SHA-256 일치 여부를 담았다.
+
 미수정 **공식 npm 2.2.0 아티팩트**에서 사전등록 레이스의 1,270회째에 첫 적중을 확인했다. 이 횟수는 요청당 성공률이 아니다. 후보 수정에는 7개 읽기 모드 × 각 1,000회 경쟁 실험에서 외부 내용 반환이 없었고, 파일시스템 테스트는 667개 통과·6개 건너뜀으로 기록됐다.
 
 ## 배운 점
@@ -39,4 +41,12 @@ flowchart TD
 
 **공개 상태:** 내 비공개 제보는 먼저 접수된 제보와 중복으로 종료됐다. 같은 유형의 [공개 권고](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p9cv-8g75-4xcg)는 2.3.0을 수정 버전으로 명시한다.
 
-[자세한 기술 기록](TECHNICAL_OVERVIEW_KO.md) · [검사와 읽기의 시간차를 그린 상세 그림](figs/toctou.png) · [라이선스](LICENSE)
+## 자료
+
+| 파일 | 확인할 내용 |
+| --- | --- |
+| [응답 발췌](public_receipts/decisive_response_redacted.json) | 허용 경로 요청과 외부 내용 응답, 파일 해시 비교 |
+| [배포본 실행 기록](public_receipts/published_artifact_run_redacted.json) | npm 패키지 무결성, `--read-only`, 적중 횟수와 원본 기록 해시 |
+| [상세 기술 기록](TECHNICAL_OVERVIEW_KO.md) · [구조도](figs/toctou.png) | 코드 경로, 재현 환경, 수정 후보와 남은 범위 |
+
+공개 JSON은 로컬 절대 경로만 가린 발췌·요약이다. 전체 1,272개 응답의 원시 transcript와 실행 러너는 이 저장소에 넣지 않았다.

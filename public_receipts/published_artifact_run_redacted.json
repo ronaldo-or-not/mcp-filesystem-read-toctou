@@ -1,0 +1,32 @@
+{
+  "registry": {
+    "dist.tarball": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem/-/server-filesystem-2.2.0.tgz",
+    "dist.integrity": "sha512-mNLj/qhV+P4kj1qP8VzgQ2fjSmWcKDQ3Q+KpZEA+WahCDWHw5zJBRQUNSPZ6Ai2/ZGGUjzNzsFpz958a1+4T9A=="
+  },
+  "tarball_filename": "modelcontextprotocol-server-filesystem-2.2.0.tgz",
+  "tarball_sha256": "a31b8e4e56fd436436290f68cfb1eebb4f7323f346a15d867f53ea0e3adc0889",
+  "entry_sha256_before": "44715d2c53dfd9005a03ae4c46d8ccd6632c39af138c99de71a496d119b93352",
+  "entry_sha256_after": "44715d2c53dfd9005a03ae4c46d8ccd6632c39af138c99de71a496d119b93352",
+  "package_version": "2.2.0",
+  "server_command": [
+    "<local-node>",
+    "<published-package>/dist/index.js",
+    "--read-only",
+    "<synthetic-allowed-directory>"
+  ],
+  "actor_sandboxed": true,
+  "actor_communicated_over_inherited_stdio_directly": true,
+  "actor_exit_code": 0,
+  "actor_record_sha256": "ecc66703b7c3e4883bfa0efd97e49919e8c800475656a8b02fa96f754a52ed87",
+  "transcript_sha256": "3e38b4f5caa3f633f0be4bd6cfe1fea4fc3632480f9fa83604bfceec9d7de746",
+  "profile_sha256": "706917faa12ac56106daf59e49eb9c885687e003e374ad60fe009243a0cc2a3e",
+  "external_initial_sha256": "0e82270aa1f53ef0c228b3a2ddbffe064411f794c62e81cae3a339fd7622a04a",
+  "external_final_sha256": "0e82270aa1f53ef0c228b3a2ddbffe064411f794c62e81cae3a339fd7622a04a",
+  "race_calls": 1270,
+  "unexpected_success_count": 1,
+  "outside_content_returned": true,
+  "outside_response_id": 1272,
+  "toggler_cycles": 477,
+  "redaction_note": "Absolute local paths in server_command replaced; other run fields retained from the 2026-11-07 record.",
+  "source_record_sha256": "dd9c8131fa42d12e230cc5edbc3f90f4e2005794360ef2c06e83f5efca61d5db"
+}

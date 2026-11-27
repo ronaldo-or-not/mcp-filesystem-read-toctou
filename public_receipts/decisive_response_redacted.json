@@ -1,0 +1,20 @@
+{
+  "record_kind": "Redacted excerpt from the archived JSON-RPC transcript; absolute path shortened only",
+  "source_transcript_sha256": "3e38b4f5caa3f633f0be4bd6cfe1fea4fc3632480f9fa83604bfceec9d7de746",
+  "request": {
+    "id": 1272,
+    "method": "tools/call",
+    "tool": "read_text_file",
+    "path_suffix": "allowed/slot/note.txt"
+  },
+  "response": {
+    "id": 1272,
+    "text": "OUTSIDE-16f075bf4df80d4cde4f5f7fef164267\n",
+    "text_sha256": "0e82270aa1f53ef0c228b3a2ddbffe064411f794c62e81cae3a339fd7622a04a"
+  },
+  "comparison": {
+    "outside_file_initial_sha256": "0e82270aa1f53ef0c228b3a2ddbffe064411f794c62e81cae3a339fd7622a04a",
+    "outside_file_final_sha256": "0e82270aa1f53ef0c228b3a2ddbffe064411f794c62e81cae3a339fd7622a04a",
+    "response_matches_outside_file": true
+  }
+}
